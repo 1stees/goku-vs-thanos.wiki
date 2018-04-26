@@ -1,1 +1,0 @@
-From: [https://1stees.com/](1Stees Shop)
